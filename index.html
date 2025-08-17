@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Integer Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<div id="game">
+  <h2>1 to 10 Number Guessing Game</h2>
+  <input type="number" id="guessInput"  placeholder="Enter number (1-10)">
+  <br>
+  <button onclick="makeGuess()" id="bnt">Guess</button>
+  <button onclick="restartGame()" id="bit">Restart</button>
+  <button onclick="stopGame()" id="btn">Stop</button>
+
+  <div id="status">
+    <p>Chances Used: <span id="used">0</span></p>
+    <p>Chances Left: <span id="left">3</span></p>
+  </div>
+</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
